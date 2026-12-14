@@ -1,0 +1,5 @@
+# Custom blocklist for AdGuard Home
+# Domains that must always be blocked (important block rules).
+
+||blsspain-belarus.com^$important
+||discovery.meethue.com^$important

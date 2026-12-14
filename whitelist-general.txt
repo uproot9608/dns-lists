@@ -1,0 +1,13 @@
+# Custom allowlist for AdGuard Home
+# Domains that must never be blocked (important allow rules).
+
+@@||owncloud.online^$important
+@@||kinogo.online^$important
+@@||cinemar.cc^$important
+@@||cfnd.cinemap.cc^$important
+@@||touch-neck.online^$important
+@@||mua.shop^$important
+@@||disk.360.yandex.ru^$important
+@@||by.info.lgsmartad.com^$important
+@@||aic-ngfts.lge.com^$important
+@@||by.nextlgsdp.com^$important
